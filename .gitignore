@@ -9,3 +9,5 @@ bot.db
 bot.db-shm
 bot.db-wal
 ./var/
+config.bat
+node_modules
